@@ -60,11 +60,11 @@ Academic_Performance_Project
 
 ### 1️⃣ Install dependencies
 
-```bash
+
 pip install -r requirements.txt
-2️⃣ Run the Streamlit app
+### 2️⃣ Run the Streamlit app
 python -m streamlit run app.py
-3️⃣ Open in browser
+### 3️⃣ Open in browser
 
 Go to:
 
